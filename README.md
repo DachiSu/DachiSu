@@ -153,15 +153,38 @@ then walking through it or rendering a photo-real still.
 <img src="https://img.shields.io/badge/Claude%20Code-191919?style=for-the-badge&logo=anthropic&logoColor=white" />
 <img src="https://img.shields.io/badge/MCP%20Servers-191919?style=for-the-badge&logo=anthropic&logoColor=white" />
 <img src="https://img.shields.io/badge/ElevenLabs-191919?style=for-the-badge&logo=elevenlabs&logoColor=white" />
+<img src="https://img.shields.io/badge/ChatGPT-191919?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Gemini-191919?style=for-the-badge&logo=googlegemini&logoColor=8E75B2" />
 
 #### Languages
-[![](https://skillicons.dev/icons?i=py,powershell,js)](https://skillicons.dev)
+[![](https://skillicons.dev/icons?i=py,powershell,js,html,css)](https://skillicons.dev)
 
 #### Backend & Frontend
-[![](https://skillicons.dev/icons?i=fastapi,react,vite,threejs,electron,html,css)](https://skillicons.dev)
+[![](https://skillicons.dev/icons?i=fastapi,flask,nodejs,react,vite,electron)](https://skillicons.dev)
+
+#### 3D, Data & Optimization
+[![](https://skillicons.dev/icons?i=threejs)](https://skillicons.dev)
+<img src="https://img.shields.io/badge/WebGPU-191919?style=for-the-badge&logo=webgpu&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-191919?style=for-the-badge&logo=numpy&logoColor=4DABCF" />
+<img src="https://img.shields.io/badge/SciPy%20(HiGHS)-191919?style=for-the-badge&logo=scipy&logoColor=8CAAE6" />
+<img src="https://img.shields.io/badge/Pydantic-191919?style=for-the-badge&logo=pydantic&logoColor=E92063" />
+
+#### Security
+<img src="https://img.shields.io/badge/CompTIA%20Security%2B-191919?style=for-the-badge&logo=comptia&logoColor=C8202F" />
+<img src="https://img.shields.io/badge/Tenable%20Nessus-191919?style=for-the-badge&logo=tenable&logoColor=00A6CE" />
+<img src="https://img.shields.io/badge/Semgrep-191919?style=for-the-badge&logo=semgrep&logoColor=27E9A5" />
+<img src="https://img.shields.io/badge/Bandit-191919?style=for-the-badge&logo=python&logoColor=FFD43B" />
+<img src="https://img.shields.io/badge/pip--audit-191919?style=for-the-badge&logo=pypi&logoColor=white" />
 
 #### Cloud, Systems & Data
-[![](https://skillicons.dev/icons?i=azure,aws,docker,linux,windows,sqlite,github)](https://skillicons.dev)
+[![](https://skillicons.dev/icons?i=aws,azure,docker,linux,ubuntu,windows,sqlite,github,vscode)](https://skillicons.dev)
+
+<img src="https://img.shields.io/badge/Microsoft%20Intune-191919?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCc+PHBhdGggZmlsbD0nI0YyNTAyMicgZD0nTTEgMWgxMHYxMEgxeicvPjxwYXRoIGZpbGw9JyM3RkJBMDAnIGQ9J00xMyAxaDEwdjEwSDEzeicvPjxwYXRoIGZpbGw9JyMwMEE0RUYnIGQ9J00xIDEzaDEwdjEwSDF6Jy8+PHBhdGggZmlsbD0nI0ZGQjkwMCcgZD0nTTEzIDEzaDEwdjEwSDEzeicvPjwvc3ZnPg==" />
+<img src="https://img.shields.io/badge/Entra%20ID-191919?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCc+PHBhdGggZmlsbD0nI0YyNTAyMicgZD0nTTEgMWgxMHYxMEgxeicvPjxwYXRoIGZpbGw9JyM3RkJBMDAnIGQ9J00xMyAxaDEwdjEwSDEzeicvPjxwYXRoIGZpbGw9JyMwMEE0RUYnIGQ9J00xIDEzaDEwdjEwSDF6Jy8+PHBhdGggZmlsbD0nI0ZGQjkwMCcgZD0nTTEzIDEzaDEwdjEwSDEzeicvPjwvc3ZnPg==" />
+<img src="https://img.shields.io/badge/Microsoft%20365-191919?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCc+PHBhdGggZmlsbD0nI0YyNTAyMicgZD0nTTEgMWgxMHYxMEgxeicvPjxwYXRoIGZpbGw9JyM3RkJBMDAnIGQ9J00xMyAxaDEwdjEwSDEzeicvPjxwYXRoIGZpbGw9JyMwMEE0RUYnIGQ9J00xIDEzaDEwdjEwSDF6Jy8+PHBhdGggZmlsbD0nI0ZGQjkwMCcgZD0nTTEzIDEzaDEwdjEwSDEzeicvPjwvc3ZnPg==" />
+<img src="https://img.shields.io/badge/SCCM-191919?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCc+PHBhdGggZmlsbD0nI0YyNTAyMicgZD0nTTEgMWgxMHYxMEgxeicvPjxwYXRoIGZpbGw9JyM3RkJBMDAnIGQ9J00xMyAxaDEwdjEwSDEzeicvPjxwYXRoIGZpbGw9JyMwMEE0RUYnIGQ9J00xIDEzaDEwdjEwSDF6Jy8+PHBhdGggZmlsbD0nI0ZGQjkwMCcgZD0nTTEzIDEzaDEwdjEwSDEzeicvPjwvc3ZnPg==" />
+<img src="https://img.shields.io/badge/VMware-191919?style=for-the-badge&logo=vmware&logoColor=white" />
+<img src="https://img.shields.io/badge/Tailscale-191919?style=for-the-badge&logo=tailscale&logoColor=white" />
 
 ---
 
