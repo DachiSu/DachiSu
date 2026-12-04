@@ -74,7 +74,7 @@ which my co-founder and I are building at Edge Capital Research.
 
 ### 🔹 [AI Tools at Ziva Tech Solutions](https://dachisu.github.io/#ziva) (SkillBridge internship, current)
 Tools I build with Claude for Ziva and its clients:
-- **AeroShield**, a cybersecurity posture program for a major U.S. airport: continuous compliance against TSA requirements, NIST CSF 2.0, the CISA performance goals and PCI DSS, configuration drift, risk with what-if, AI governance, tabletop exercises, an AI pre-screener and a redaction assistant
+- **AeroShield**, a cybersecurity posture program: continuous compliance against TSA requirements, NIST CSF 2.0, the CISA performance goals and PCI DSS, configuration drift, risk with what-if, AI governance, tabletop exercises, an AI pre-screener and a redaction assistant
 
 ![AeroShield 3D airport view at night, layout altered and labels removed, synthetic data](assets/aero-3d.webp)
 
