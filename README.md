@@ -28,17 +28,6 @@ code review before anything ships.
 
 ---
 
-## 🧾 Receipts
-
-- Fixed the region's most critical system after it went fully down, then led its restoration across **5 sites**.
-- Certified **284 people** across 62 job roles through a technical training program I designed and taught.
-- Imaged **506 computers** 5x faster with a deployment system I built, saving about 200 labor hours a year.
-- Gave priority IT support to **101 senior leaders**, including 10 generals, on a 9,000-user network.
-- Demoed my AI tools to about **6 client companies** at Ziva.
-- Shipped FirmDesk and Allocate with **419 automated tests** between them.
-
----
-
 ## 🚀 What I'm Building
 
 ### 🔹 [EdGe](https://dachisu.github.io/#edge): AI Command Center for Trading Research
