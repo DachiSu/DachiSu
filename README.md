@@ -17,7 +17,7 @@
 I'm Dachi, an AI developer in the New York City area and co-founder of **Edge Capital Research LLC**. I spent five
 years in the U.S. Air Force keeping computers, networks and accounts working for thousands of people. I'm currently
 an AI developer and cybersecurity analyst at **Ziva Tech Solutions** on a SkillBridge internship, building AI tools for
-the team and its clients, including a cybersecurity posture program for a major U.S. airport. At Edge Capital Research
+the team and its clients, including a cybersecurity posture program. At Edge Capital Research
 I built EdGe, a voice-driven AI command center for our trading research.
 
 I build mostly with Claude and Claude Code. I talk to the people who will use a tool first, ship a small version, and
@@ -76,9 +76,9 @@ which my co-founder and I are building at Edge Capital Research.
 Tools I build with Claude for Ziva and its clients:
 - **AeroShield**, a cybersecurity posture program for a major U.S. airport: continuous compliance against TSA requirements, NIST CSF 2.0, the CISA performance goals and PCI DSS, configuration drift, risk with what-if, AI governance, tabletop exercises, an AI pre-screener and a redaction assistant
 
-![AeroShield compliance screen, synthetic data](assets/aero-compliance.webp)
+![AeroShield 3D airport view at night, layout altered and labels removed, synthetic data](assets/aero-3d.webp)
 
-- **Decision-as-a-Program**: a formal decision schema with a governed AI agent that interviews stakeholders and shows what would flip the decision, ending in a signer-ready package with a hash-chained audit trail; I wrote the proposal and built the software for a U.S. Army SBIR solicitation (decision pending)
+- **Decision-as-a-Program**: a formal decision schema with a governed AI agent that interviews stakeholders and shows what would flip the decision, ending in a signer-ready package with a hash-chained audit trail
 
 ![Decision-as-a-Program trade study screen, fictional data](assets/dap-hud.webp)
 
