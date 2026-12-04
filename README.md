@@ -170,21 +170,25 @@ then walking through it or rendering a photo-real still.
 <img src="https://img.shields.io/badge/Pydantic-191919?style=for-the-badge&logo=pydantic&logoColor=E92063" />
 
 #### Security
+<p>
 <img src="https://img.shields.io/badge/CompTIA%20Security%2B-191919?style=for-the-badge&logo=comptia&logoColor=C8202F" />
 <img src="https://img.shields.io/badge/Tenable%20Nessus-191919?style=for-the-badge&logo=tenable&logoColor=00A6CE" />
 <img src="https://img.shields.io/badge/Semgrep-191919?style=for-the-badge&logo=semgrep&logoColor=27E9A5" />
 <img src="https://img.shields.io/badge/Bandit-191919?style=for-the-badge&logo=python&logoColor=FFD43B" />
 <img src="https://img.shields.io/badge/pip--audit-191919?style=for-the-badge&logo=pypi&logoColor=white" />
+</p>
 
 #### Cloud, Systems & Data
 [![](https://skillicons.dev/icons?i=aws,azure,docker,linux,ubuntu,windows,sqlite,github,vscode)](https://skillicons.dev)
 
+<p>
 <img src="https://img.shields.io/badge/Microsoft%20Intune-191919?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCc+PHBhdGggZmlsbD0nI0YyNTAyMicgZD0nTTEgMWgxMHYxMEgxeicvPjxwYXRoIGZpbGw9JyM3RkJBMDAnIGQ9J00xMyAxaDEwdjEwSDEzeicvPjxwYXRoIGZpbGw9JyMwMEE0RUYnIGQ9J00xIDEzaDEwdjEwSDF6Jy8+PHBhdGggZmlsbD0nI0ZGQjkwMCcgZD0nTTEzIDEzaDEwdjEwSDEzeicvPjwvc3ZnPg==" />
 <img src="https://img.shields.io/badge/Entra%20ID-191919?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCc+PHBhdGggZmlsbD0nI0YyNTAyMicgZD0nTTEgMWgxMHYxMEgxeicvPjxwYXRoIGZpbGw9JyM3RkJBMDAnIGQ9J00xMyAxaDEwdjEwSDEzeicvPjxwYXRoIGZpbGw9JyMwMEE0RUYnIGQ9J00xIDEzaDEwdjEwSDF6Jy8+PHBhdGggZmlsbD0nI0ZGQjkwMCcgZD0nTTEzIDEzaDEwdjEwSDEzeicvPjwvc3ZnPg==" />
 <img src="https://img.shields.io/badge/Microsoft%20365-191919?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCc+PHBhdGggZmlsbD0nI0YyNTAyMicgZD0nTTEgMWgxMHYxMEgxeicvPjxwYXRoIGZpbGw9JyM3RkJBMDAnIGQ9J00xMyAxaDEwdjEwSDEzeicvPjxwYXRoIGZpbGw9JyMwMEE0RUYnIGQ9J00xIDEzaDEwdjEwSDF6Jy8+PHBhdGggZmlsbD0nI0ZGQjkwMCcgZD0nTTEzIDEzaDEwdjEwSDEzeicvPjwvc3ZnPg==" />
 <img src="https://img.shields.io/badge/SCCM-191919?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCc+PHBhdGggZmlsbD0nI0YyNTAyMicgZD0nTTEgMWgxMHYxMEgxeicvPjxwYXRoIGZpbGw9JyM3RkJBMDAnIGQ9J00xMyAxaDEwdjEwSDEzeicvPjxwYXRoIGZpbGw9JyMwMEE0RUYnIGQ9J00xIDEzaDEwdjEwSDF6Jy8+PHBhdGggZmlsbD0nI0ZGQjkwMCcgZD0nTTEzIDEzaDEwdjEwSDEzeicvPjwvc3ZnPg==" />
 <img src="https://img.shields.io/badge/VMware-191919?style=for-the-badge&logo=vmware&logoColor=white" />
 <img src="https://img.shields.io/badge/Tailscale-191919?style=for-the-badge&logo=tailscale&logoColor=white" />
+</p>
 
 ---
 
