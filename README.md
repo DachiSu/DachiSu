@@ -30,14 +30,12 @@ code review before anything ships.
 
 ## 🧾 Receipts
 
-| | |
-|---|---|
-| **12+** | typed tools my Claude agent uses to query live data, read code, write reports and drive the interface |
-| **0.3 s** | voice navigation in EdGe, down from 12-18 s after I traced the delays one by one |
-| **18** | verified defects found and fixed by a multi-agent adversarial code review |
-| **30 min → 1 min** | a security questionnaire, filled out by an AI tool I built |
-| **2,000+** | people who used the automated document redaction tool I built in the Air Force |
-| **11,000** | devices scanned by my PowerShell compliance script, clearing 3,700 vulnerabilities |
+- Fixed the region's most critical system after it went fully down, then led its restoration across **5 sites**.
+- Certified **284 people** across 62 job roles through a technical training program I designed and taught.
+- Imaged **506 computers** 5x faster with a deployment system I built, saving about 200 labor hours a year.
+- Gave priority IT support to **101 senior leaders**, including 10 generals, on a 9,000-user network.
+- Demoed my AI tools to about **6 client companies** at Ziva.
+- Shipped FirmDesk and Allocate with **419 automated tests** between them.
 
 ---
 
