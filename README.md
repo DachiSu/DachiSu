@@ -14,7 +14,7 @@
 
 ## 👋 About Me
 
-I'm Dachi, an AI developer in the New York City area and co-founder of **Edge Capital Research LLC**. I spent five
+I'm Dachi, an AI developer in the New York City area and co-founder of **Edge Capital Research LLC**. I spent 5+
 years in the U.S. Air Force keeping computers, networks and accounts working for thousands of people. I'm currently
 an AI developer and cybersecurity analyst at **Ziva Tech Solutions** on a SkillBridge internship, building AI tools for
 the team and its clients, including a cybersecurity posture program. At Edge Capital Research
